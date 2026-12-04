@@ -1,9 +1,8 @@
 # user/Intervaries
-Junior Software Engineer
-Full-Stack my beloved!
+Junior Software Engineer with **0 years of experience**
 
 ## Achievements
-- Created a useful asset plugin that reached 100+ downloads
+- Created a public asset plugin with **100+ downloads**
 
 ## Specialties
 - Luau (Medior)
