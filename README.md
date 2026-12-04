@@ -1,12 +1,13 @@
-# 👤 Intervaries
+# user/Intervaries
 Junior Software Engineer
+Full-Stack my beloved!
 
-## 🏆 Achievements
-- Created a useful plugin with 100+ downloads
+## Achievements
+- Created a useful asset plugin that reached 100+ downloads
 
-## 📖 Specialties
-- LUAU
-- Python
+## Specialties
+- Luau (Medior)
+- Python (Junior)
 
 <!--
 **intervaries/intervaries** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
