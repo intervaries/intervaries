@@ -1,10 +1,11 @@
-# user/Intervaries
-Junior Software Engineer with **0 years of experience**
+# 👤 Intervaries
+`Intervaries` is a Junior Software Engineer with **0 years of experience.**
 
-## Achievements
+## 🏆 Achievements
 - Created a public asset plugin with **100+ downloads**
+- Developed a game reaching **30,000+ total plays**
 
-## Specialties
+## 📖 Specialties
 - Luau (Medior)
 - Python (Junior)
 
