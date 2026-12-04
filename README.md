@@ -1,4 +1,12 @@
-## Hi there 👋
+# 👤 Intervaries
+Junior Software Engineer
+
+## 🏆 Achievements
+- Created a useful plugin with 100+ downloads
+
+## 📖 Specialties
+- LUAU
+- Python
 
 <!--
 **intervaries/intervaries** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
